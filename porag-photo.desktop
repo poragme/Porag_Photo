@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Porag Photo
+Comment=Free full-featured photo editor
+Exec=porag-photo
+Icon=porag-photo
+Terminal=false
+Type=Application
+Categories=Graphics;Photography;RasterGraphics;
+Keywords=photo;editor;image;paint;filter;layers;

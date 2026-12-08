@@ -1,0 +1,6 @@
+#!/bin/sh
+# Porag Photo launcher - uses the bundled (vendored) Pillow first.
+APP_DIR=/usr/lib/porag-photo
+export PYTHONPATH="$APP_DIR/vendor:$APP_DIR${PYTHONPATH:+:$PYTHONPATH}"
+export PORAG_PHOTO_ASSETS=/usr/share/porag-photo/assets
+exec python3 "$APP_DIR/porag_photo.py" "$@"
